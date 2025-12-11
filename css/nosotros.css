@@ -1,0 +1,92 @@
+/* Fondo general de la sección (Azul intermedio del mockup) */
+.mv-section {
+    background-color: #3b76a8; /* Un azul similar al fondo de las tarjetas */
+    padding: 50px 0;
+    min-height: calc(100vh - 150px); /* Para llenar pantalla si es necesario */
+}
+
+/* Contenedor de cada tarjeta (Misión/Visión) */
+.mv-card {
+    display: flex;
+    align-items: center; /* Centrar verticalmente */
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Caja de texto blanca */
+.mv-text-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 40px; /* Bordes muy redondeados como el mockup */
+    flex: 1; /* Ocupa el 50% del espacio disponible */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 2;
+}
+
+.mv-text-box h2 {
+    color: var(--dark-blue-header); /* Usa variable global */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.mv-text-box p {
+    color: #555;
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 0.95rem;
+}
+
+/* Caja de la imagen */
+.mv-image-box {
+    flex: 1; /* Ocupa el otro 50% */
+    position: relative;
+    height: 300px;
+}
+
+.mv-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px; /* Misma redondez que el texto */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* El círculo decorativo cian (Solo en la primera tarjeta) */
+.deco-circle {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: #00ced1; /* Cian */
+    border-radius: 50%;
+    top: 50%;
+    left: -25px; /* Que sobresalga un poco */
+    transform: translateY(-50%);
+    z-index: 3;
+}
+
+/* Clase para invertir el orden en la Visión (Imagen izq - Texto der) */
+/* Por defecto flex es row, aquí no necesitamos cambiar mucho en CSS si cambiamos el HTML, 
+   pero si quieres forzarlo visualmente sin cambiar HTML usa: flex-direction: row-reverse */
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .mv-card {
+        flex-direction: column;
+    }
+    
+    .mv-card.reverse-layout {
+        flex-direction: column-reverse; /* Para que la imagen quede arriba en móvil también si quieres */
+    }
+
+    .mv-text-box, .mv-image-box {
+        width: 100%;
+        flex: none;
+    }
+
+    .deco-circle {
+        display: none; /* Ocultar en móvil para que no estorbe */
+    }
+}

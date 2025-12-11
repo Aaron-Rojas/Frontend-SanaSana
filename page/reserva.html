@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Reserva de Cita</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/reserva.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+
+
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="window.location.href='../index.html'">Salir</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title-bar">
+            <h1>La salud es lo primordial</h1>
+        </div>
+
+        <section class="reserva-section">
+            <div class="container">
+                <h2 class="reserva-title">Formulario de reserva de Cita</h2>
+
+                    <form class="reserva-form" onsubmit="event.preventDefault(); procesarReserva();">                    
+                    <div class="form-grid-3-cols">
+                        
+                        <div class="col-group">
+                            <div class="input-group">
+                                <input type="text" id="res-dni"  placeholder="Ingrese el DNI del paciente" required>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="res-nombres"  placeholder="Ingrese los nombres del paciente" required>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="res-apellidos"  placeholder="Ingrese el apellido paterno y materno" required>
+                                <div class="underline"></div>
+                            </div>
+                            <div style="height: 20px;"></div>
+                            
+                            <div class="input-group">
+                                <select id="res-especialidad" required>
+                                    <option value="" disabled selected>Especialidad</option>
+                                    <option value="medicina_general">Medicina General</option>
+                                    <option value="pediatria">Pediatría</option>
+                                    <option value="cardiologia">Cardiología</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <select id="res-servicio" required>
+                                    <option value="" disabled selected>Servicio</option>
+                                    <option value="consulta">Consulta Externa</option>
+                                    <option value="teleconsulta">Teleconsulta</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+
+                        <div class="col-group">
+                            <div class="input-group">
+                                <input type="date" id="res-fecha" placeholder="Fecha de la cita" onfocus="(this.type='date')" onblur="(this.type='text')">
+                                <div class="underline"></div>
+                            </div>
+
+                            <div class="calendar-widget">
+                                <div class="cal-days">
+                                    <span>Su</span> <span>Mo</span> <span>Tu</span> <span>We</span> <span>Th</span> <span>Fr</span> <span>Sa</span>
+                                </div>
+                                <div class="cal-dates">
+                                    <span class="dim">29</span> <span class="dim">30</span> <span>1</span> <span>2</span> <span>3</span> <span>4</span> <span>5</span>
+                                    <span>6</span> <span>7</span> <span>8</span> <span>9</span> <span>10</span> <span>11</span> <span>12</span>
+                                    <span>13</span> <span>14</span> <span class="active-date">15</span> <span>16</span> <span>17</span> <span>18</span> <span>19</span>
+                                    <span>20</span> <span>21</span> <span>22</span> <span>23</span> <span>24</span> <span>25</span> <span>26</span>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <select id="res-turno" required>
+                                    <option value="" disabled selected>Turno</option>
+                                    <option value="mañana">Mañana (8:00 - 12:00)</option>
+                                    <option value="tarde">Tarde (14:00 - 18:00)</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <select id="res-doctor" required>
+                                    <option value="" disabled selected>Doctor(a)</option>
+                                    <option value="dr_juarez">Dr. Juarez</option>
+                                    <option value="dra_perez">Dra. Perez</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+
+                        <div class="col-group">
+                            <div class="input-group">
+                                <input type="time" id="res-hora"    placeholder="Hora de la cita" onfocus="(this.type='time')" onblur="(this.type='text')">
+                                <div class="underline"></div>
+                            </div>
+
+                            <div class="clock-widget-container">
+                                <div class="clock-face">
+                                    <div class="hand hour-hand"></div>
+                                    <div class="hand minute-hand"></div>
+                                    <div class="center-dot"></div>
+                                    <div class="marker m-12"></div>
+                                    <div class="marker m-3"></div>
+                                    <div class="marker m-6"></div>
+                                    <div class="marker m-9"></div>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <select id="res-provincia" required>
+                                    <option value="" disabled selected>Seleccione la provincia</option>
+                                    <option value="lima">Lima</option>
+                                    <option value="arequipa">Arequipa</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                            <div class="input-group">
+                                <select id="res-sede" required>
+                                    <option value="" disabled selected>Seleccione la sede</option>
+                                    <option value="rebagliati">H. Rebagliati</option>
+                                    <option value="almenara">H. Almenara</option>
+                                </select>
+                                <div class="underline"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="res-pago" class="bottom-payment-area">
+                        <div class="price-box">
+                            <span class="price-label">Precio:</span>
+                            <span class="price-value">s/ 45.00</span>
+                        </div>
+                        
+                        <div class="payment-select-box">
+                            <div class="input-group no-margin">
+                                <select required>
+                                    <option value="" disabled selected>Forma de Pago</option>
+                                    <option value="visa">Tarjeta Crédito/Débito</option>
+                                    <option value="yape">Billetera Digital (Yape/Plin)</option>
+                                    <option value="efectivo">Pago en Banco</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="qr-box">
+                            <img src="../img/qr.jpeg" alt="QR Code">
+                        </div>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 20px;">
+                        <button type="submit" class="btn-reservar-final">Confirmar Reserva</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+
+
+<script>
+    function verificarDoctorPreseleccionado() {
+    // Solo ejecutamos si estamos en la página de reserva (buscando un ID único del form)
+    const selectDoctor = document.getElementById('res-doctor');
+    
+    if (selectDoctor) { // Si existe el input de doctor en esta página...
+        
+        // 1. Buscamos si hay algo guardado desde "Staff Médico"
+        const doctorGuardado = localStorage.getItem('doctor_seleccionado');
+        
+        if (doctorGuardado) {
+            // 2. OPCIÓN A: Crear una opción nueva y seleccionarla (Más seguro para prototipos)
+            // Esto asegura que el nombre aparezca aunque no esté en tu lista original de HTML
+            const nuevaOpcion = document.createElement("option");
+            nuevaOpcion.text = doctorGuardado;
+            nuevaOpcion.value = "doc_seleccionado";
+            nuevaOpcion.selected = true; // Lo marcamos como seleccionado
+            selectDoctor.add(nuevaOpcion);
+            
+            // Opcional: Avisar al usuario
+            // alert(`Hemos pre-seleccionado al ${doctorGuardado} para tu cita.`);
+        }
+    }
+}
+
+// Asegúrate de llamar a esta función cuando cargue la página
+window.addEventListener('load', verificarDoctorPreseleccionado);
+</script>

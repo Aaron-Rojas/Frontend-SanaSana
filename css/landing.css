@@ -1,0 +1,133 @@
+/* === HERO SECTION === */
+.hero-section {
+    background-color: #f0f0f0;
+}
+
+
+.video-container {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    background-color: #000;
+    overflow: hidden;
+}
+
+.video-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+.play-btn {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.6);
+    border: none;
+    color: white;
+    font-size: 40px;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* === BANNER INFORMACIÓN (CTA) === */
+.info-cta-banner {
+    background-color: var(--info-blue);
+    color: white;
+    padding: 30px 0;
+}
+
+.cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.cta-text { flex: 2; font-size: 14px; line-height: 1.5; }
+.cta-button { flex: 1; text-align: right; }
+
+.btn-reservar {
+    background-color: white;
+    color: #333;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-reservar:hover { background-color: #f0f0f0; }
+
+/* === SOCIAL BANNER (ACTUALIZADO) === */
+.social-banner {
+    background-color: #4b6cb7;
+    color: white;
+    padding: 20px 0;
+}
+
+.social-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Contenedor principal de iconos */
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Icono Gigante de WhatsApp */
+.icon-whatsapp {
+    color: #25D366;
+    font-size: 40px;
+    background: white;
+    border-radius: 50%;
+    width: 50px; height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.icon-whatsapp:hover { transform: scale(1.1); }
+
+/* Contenedor de los iconos cuadrados grises */
+.other-icons {
+    display: flex;
+    gap: 10px;
+}
+
+/* Estilo para los botones cuadrados de redes */
+.social-square {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.2); /* Fondo semitransparente */
+    color: white;
+    width: 40px; height: 40px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 5px; /* Bordes ligeramente redondeados */
+    transition: background 0.3s;
+}
+
+.social-square:hover { background: rgba(255,255,255,0.4); }
+
+@media (max-width: 768px) {
+    .cta-content, .social-content { flex-direction: column; text-align: center; gap: 20px;}
+    .cta-button { text-align: center; }
+}

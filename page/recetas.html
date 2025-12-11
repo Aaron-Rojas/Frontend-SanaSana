@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Mis Recetas</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/recetas.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="window.location.href='../index.html'">Salir</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title-bar">
+            <h1>Historial de Recetas Médicas</h1>
+        </div>
+
+        <section class="recipes-section">
+            <div class="container">
+                
+                <div class="recipe-card">
+                    <div class="recipe-header">
+                        <div class="header-info">
+                            <h3><i class="fa-solid fa-stethoscope"></i> Cardiología</h3>
+                            <span class="date">10 Dic 2024</span>
+                        </div>
+                        <div class="doctor-info">
+                            <p>Dr. Juan Pérez (CMP: 35423)</p>
+                            <span class="badge-status active">Vigente</span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-body">
+                        <div class="med-item">
+                            <div class="med-details">
+                                <h4>Losartán Potásico 50mg</h4>
+                                <p class="dose"><i class="fa-regular fa-clock"></i> Tomar 1 tableta cada 12 horas por 30 días.</p>
+                                <p class="indications"><strong>Indicaciones:</strong> Tomar con el desayuno.</p>
+                            </div>
+                            
+                            <div class="pharmacy-prices">
+                                <p class="price-label">Disponibilidad en zona:</p>
+                                <div class="price-buttons">
+                                    <a href="#" class="btn-pharma inkafarma" onclick="alert('Redirigiendo a InkaFarma...')">
+                                        <i class="fa-solid fa-capsules"></i> InkaFarma <strong>S/ 15.00</strong>
+                                    </a>
+                                    <a href="#" class="btn-pharma mifarma" onclick="alert('Redirigiendo a MiFarma...')">
+                                        <i class="fa-solid fa-tablets"></i> MiFarma <strong>S/ 15.50</strong>
+                                    </a>
+                                    <a href="#" class="btn-pharma boticas" onclick="alert('Redirigiendo a Boticas Perú...')">
+                                        <i class="fa-solid fa-prescription-bottle-medical"></i> Boticas Perú <strong>S/ 14.00</strong>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="divider">
+
+                        <div class="med-item">
+                            <div class="med-details">
+                                <h4>Atorvastatina 20mg</h4>
+                                <p class="dose"><i class="fa-regular fa-clock"></i> Tomar 1 tableta en la noche.</p>
+                            </div>
+                            
+                            <div class="pharmacy-prices">
+                                <p class="price-label">Disponibilidad en zona:</p>
+                                <div class="price-buttons">
+                                    <a href="#" class="btn-pharma inkafarma">
+                                        <i class="fa-solid fa-capsules"></i> InkaFarma <strong>S/ 22.00</strong>
+                                    </a>
+                                    <a href="#" class="btn-pharma mifarma">
+                                        <i class="fa-solid fa-tablets"></i> MiFarma <strong>S/ 21.50</strong>
+                                    </a>
+                                    <a href="#" class="btn-pharma boticas">
+                                        <i class="fa-solid fa-prescription-bottle-medical"></i> Boticas Perú <strong>S/ 20.00</strong>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="recipe-footer">
+                        <button class="btn-download" onclick="alert('Descargando PDF...')">
+                            <i class="fa-solid fa-download"></i> Descargar Receta Médica
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="recipe-card expired">
+                    <div class="recipe-header">
+                        <div class="header-info">
+                            <h3><i class="fa-solid fa-user-doctor"></i> Medicina General</h3>
+                            <span class="date">15 Ago 2024</span>
+                        </div>
+                        <div class="doctor-info">
+                            <p>Dr. Carlos Ruiz (CMP: 29881)</p>
+                            <span class="badge-status finished">Finalizada</span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-body">
+                        <div class="med-item">
+                            <div class="med-details">
+                                <h4>Paracetamol 500mg</h4>
+                                <p class="dose"><i class="fa-regular fa-clock"></i> 1 tableta condicional a fiebre.</p>
+                            </div>
+                            <div class="pharmacy-prices">
+                                <p class="price-label">Precios referenciales:</p>
+                                <div class="price-buttons">
+                                    <a href="#" class="btn-pharma inkafarma">InkaFarma <strong>S/ 2.00</strong></a>
+                                    <a href="#" class="btn-pharma mifarma">MiFarma <strong>S/ 2.10</strong></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="recipe-footer">
+                        <button class="btn-download outline" onclick="alert('Descargando Histórico...')">
+                            <i class="fa-solid fa-file-pdf"></i> Ver PDF
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

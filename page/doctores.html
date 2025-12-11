@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Staff Médico</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/doctores.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+
+
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="window.location.href='login.html'">Acceso</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title-bar">
+            <h1>Nuestros Especialistas</h1>
+        </div>
+
+        <section class="doctors-section">
+            <div class="container">
+                
+                <div class="search-bar-container">
+                    <div class="search-input-wrapper">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Buscar por nombre o especialidad...">
+                    </div>
+                    <button class="btn-search">Buscar</button>
+                </div>
+
+                <div class="doctors-grid">
+                    
+                    <div class="doctor-card">
+                        <div class="doc-img">
+                            <img src="https://img.freepik.com/foto-gratis/medico-sonriente-con-estetoscopio-aislado-gris_651396-974.jpg" alt="Doctor 1">
+                        </div>
+                        <div class="doc-info">
+                            <h3>Dr. Juan Pérez</h3>
+                            <span class="cmp">CMP: 35423</span>
+                            <p class="specialty">Cardiología</p>
+                            <button class="btn-schedule" onclick="openModal('Dr. Juan Pérez', 'Cardiología')">
+                                <i class="fa-regular fa-calendar-check"></i> Ver Horarios
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="doctor-card">
+                        <div class="doc-img">
+                            <img src="https://img.freepik.com/foto-gratis/mujer-doctora-vistiendo-bata-laboratorio-estetoscopio-aislado_1303-29791.jpg" alt="Doctor 2">
+                        </div>
+                        <div class="doc-info">
+                            <h3>Dra. María Lopez</h3>
+                            <span class="cmp">CMP: 41002</span>
+                            <p class="specialty">Pediatría</p>
+                            <button class="btn-schedule" onclick="openModal('Dra. María Lopez', 'Pediatría')">
+                                <i class="fa-regular fa-calendar-check"></i> Ver Horarios
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="doctor-card">
+                        <div class="doc-img">
+                            <img src="https://img.freepik.com/foto-gratis/retrato-hombre-sonriente-alegre-bata-blanca_171337-11438.jpg" alt="Doctor 3">
+                        </div>
+                        <div class="doc-info">
+                            <h3>Dr. Carlos Ruiz</h3>
+                            <span class="cmp">CMP: 29881</span>
+                            <p class="specialty">Medicina General</p>
+                            <button class="btn-schedule" onclick="openModal('Dr. Carlos Ruiz', 'Medicina General')">
+                                <i class="fa-regular fa-calendar-check"></i> Ver Horarios
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="scheduleModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            
+            <div class="modal-header">
+                <h2 id="modalDoctorName">Nombre del Doctor</h2>
+                <p id="modalSpecialty">Especialidad</p>
+            </div>
+
+            <div class="schedule-table-container">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Turno</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="shift-label">Mañana</td>
+                            <td><span class="available-slot">08:00 - 12:00<br><small>Cons. 101</small></span></td>
+                            <td>-</td>
+                            <td><span class="available-slot">09:00 - 13:00<br><small>Cons. 101</small></span></td>
+                            <td>-</td>
+                            <td><span class="available-slot">08:00 - 12:00<br><small>Cons. 101</small></span></td>
+                        </tr>
+                        <tr>
+                            <td class="shift-label">Tarde</td>
+                            <td>-</td>
+                            <td><span class="available-slot">14:00 - 18:00<br><small>Cons. 101</small></span></td>
+                            <td>-</td>
+                            <td><span class="available-slot">15:00 - 19:00<br><small>Cons. 101</small></span></td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn-book-now" onclick="goToReserva()">
+                    Reservar Cita con este Doctor
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/doctores.js"></script> </body>
+</html>

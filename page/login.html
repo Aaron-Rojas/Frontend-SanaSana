@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Iniciar Sesión</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/login.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="window.location.href='pages/login.html'">Acceso</button>
+                <button class="btn-register" onclick="window.location.href='registro.html'">Registro</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title-bar">
+            <h1>La salud es lo primordial</h1>
+        </div>
+
+        <section class="login-section">
+            <div class="login-container">
+                
+                <div class="login-card">
+                    <h2>Iniciar sesión</h2>
+                    
+                    <form onsubmit="event.preventDefault(); showAlert('Iniciando sesión...');">
+                        
+                        <div class="input-group">
+                            <label for="dni" class="sr-only">Ingrese su DNI</label>
+                            <input type="text" id="dni" placeholder="Ingrese su DNI" required>
+                            <div class="underline"></div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password" class="sr-only">Ingrese su contraseña</label>
+                            <input type="password" id="password" placeholder="Ingrese su contraseña" required>
+                            <div class="underline"></div>
+                        </div>
+
+                        <button type="submit" class="btn-ingresar">Ingresar</button>
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

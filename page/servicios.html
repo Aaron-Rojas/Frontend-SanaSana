@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Servicios</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/servicios.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="showAlert('Ir a Login')">Acceso</button>
+                <button class="btn-register" onclick="showAlert('Ir a Registro')">Registro</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-title-bar">
+            <h1>La salud es lo primordial</h1>
+        </div>
+
+        <section class="services-section">
+            <div class="container">
+                
+                <div class="specialties-header">
+                    <h2>Nuestras especialidades</h2>
+                </div>
+
+                <div class="services-grid">
+                    
+                    <div class="service-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?q=80&w=1000&auto=format&fit=crop" alt="Salud Mental">
+                        </div>
+                        <div class="card-content">
+                            <h3>Salud Mental y Emocional</h3>
+                            <p>En EsSalud brindamos programas y terapias especializadas para el cuidado de la salud mental, ayudando a gestionar la ansiedad, el estrés, la depresión y otros trastornos emocionales. Nuestro objetivo es fomentar un bienestar integral.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?q=80&w=1000&auto=format&fit=crop" alt="Terapia Física">
+                        </div>
+                        <div class="card-content">
+                            <h3>Terapia Ocupacional y Rehabilitación</h3>
+                            <p>Ofrecemos programas personalizados de terapia ocupacional y rehabilitación orientados a recuperar la independencia, potenciar las habilidades y mejorar la calidad de vida de nuestros asegurados.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=1000&auto=format&fit=crop" alt="Pediatría">
+                        </div>
+                        <div class="card-content">
+                            <h3>Apoyo Educativo y Desarrollo Infantil</h3>
+                            <p>EsSalud impulsa programas de apoyo educativo y estrategias de desarrollo integral para niños y adolescentes, fortaleciendo su aprendizaje, habilidades sociales y bienestar emocional.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1000&auto=format&fit=crop" alt="Nutricionista">
+                        </div>
+                        <div class="card-content">
+                            <h3>Nutrición y Estilo de Vida</h3>
+                            <p>Promovemos una alimentación balanceada y hábitos saludables que se adaptan a las necesidades de cada persona, contribuyendo a mejorar la salud, la energía y la prevención de enfermedades.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

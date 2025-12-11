@@ -1,0 +1,167 @@
+/* Fondo de la página */
+.chat-wrapper {
+    background-color: #f4f4f4;
+    min-height: calc(100vh - 80px); /* Resto altura del header */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Tarjeta Principal del Chat */
+.chat-card {
+    background-color: white;
+    width: 100%;
+    max-width: 500px; /* Ancho tipo móvil */
+    height: 600px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+/* === HEADER DEL CHAT === */
+.chat-header {
+    background-color: #1e3750; /* Azul oscuro corporativo */
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.agent-avatar {
+    position: relative;
+    width: 50px; height: 50px;
+}
+
+.agent-avatar img {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    background-color: white;
+    padding: 2px;
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 2px; right: 2px;
+    width: 12px; height: 12px;
+    background-color: #2ecc71; /* Verde online */
+    border-radius: 50%;
+    border: 2px solid #1e3750;
+}
+
+.agent-info h3 { font-size: 1.1rem; margin: 0; }
+.agent-info p { font-size: 0.8rem; opacity: 0.8; margin: 0; }
+
+/* === CUERPO DEL CHAT (SCROLL) === */
+.chat-body {
+    flex: 1;
+    background-color: #eef2f5; /* Gris muy clarito */
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Estilos de Mensajes */
+.message {
+    display: flex;
+    animation: fadeIn 0.3s ease;
+}
+
+.message.bot { justify-content: flex-start; }
+.message.user { justify-content: flex-end; }
+
+.msg-bubble {
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 15px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Burbuja Bot (Blanca/Gris) */
+.message.bot .msg-bubble {
+    background-color: white;
+    color: #333;
+    border-bottom-left-radius: 2px; /* Efecto pico */
+}
+
+/* Burbuja Usuario (Azul SanaSana) */
+.message.user .msg-bubble {
+    background-color: #5fa8d3;
+    color: white;
+    border-bottom-right-radius: 2px; /* Efecto pico */
+}
+
+/* Botones de respuesta rápida (Chips) */
+.quick-replies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.quick-replies button {
+    background-color: white;
+    border: 1px solid #5fa8d3;
+    color: #1e3750;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.quick-replies button:hover {
+    background-color: #5fa8d3;
+    color: white;
+}
+
+/* === FOOTER (INPUT) === */
+.chat-footer {
+    padding: 15px;
+    background-color: white;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 10px;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.chat-footer input:focus { border-color: #5fa8d3; }
+
+.btn-send {
+    background-color: #1e3750;
+    color: white;
+    border: none;
+    width: 45px; height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+}
+
+.btn-send:hover { transform: scale(1.1); }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

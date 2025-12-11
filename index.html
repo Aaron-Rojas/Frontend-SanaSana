@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Inicio</title>
+    
+    <link rel="stylesheet" href="css/global.css">
+    
+    <link rel="stylesheet" href="css/landing.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="page/nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="page/doctores.html"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="page/servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="page/recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="page/chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login" onclick="window.location.href='page/login.html'">Acceso</button>
+                <button class="btn-register" style="opacity: 0.7; cursor: default;" onclick="window.location.href='page/registro.html'">Registro</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="page-title-bar">
+                <h1>La salud es lo primordial</h1>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <img src="https://saludconlupa.com/media/images/shutterstock_131191718.width-1920.jpg" alt="Paciente y Doctor">
+                </div>
+            </div>
+        </section>
+
+        <section class="info-cta-banner">
+            <div class="container cta-content">
+                <div class="cta-text">
+                    <p>EsSalud es el Seguro Social de Salud del Perú, encargado de brindar atención Integral a millones de asegurados en todo el país...</p>
+                </div>
+                <div class="cta-button">
+                    <button class="btn-reservar" onclick="window.location.href='page/reserva.html'">RESERVAR UNA CITA</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="social-banner">
+            <div class="container social-content">
+                <div class="social-logo">
+                    <i class="fa-solid fa-people-roof"></i>
+                    <span>SanaSana</span>
+                </div>
+                
+                <h2>Médicos del Perú a tu servicio</h2>
+
+                <div class="social-icons">
+                    <a href="#" class="icon-whatsapp" onclick="showAlert('WhatsApp')">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    
+                    <div class="other-icons">
+                        <a href="#" class="social-square" onclick="showAlert('Facebook')">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-square" onclick="showAlert('Instagram')">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-square" onclick="showAlert('TikTok')">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Somos EsSalud Perú</h3>
+                <p>El Seguro Social de Salud del Perú (EsSalud) brinda atención médica integral...</p>
+            </div>
+            <div class="footer-col border-left">
+                <h3>Visítanos o Contáctanos</h3>
+                <p>Sede Central: Av. Arenales 1402 – Jesús María, Lima – Perú</p>
+            </div>
+            <div class="footer-col border-left">
+                <p>Central Telefónica: (01) 411 8000</p>
+                <p>EsSalud en Línea: 107</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>2025 © EsSalud Perú. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

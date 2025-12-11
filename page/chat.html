@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SanaSana - Chat de Ayuda</title>
+    
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/chat.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-people-roof"></i>
+                <span>SanaSana</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+                <a href="nosotros.html"><i class="fa-solid fa-circle-plus"></i> Nosotros</a>
+                <a href="doctores.html" class="active"><i class="fa-solid fa-user-doctor"></i> Staff Médico</a>
+                <a href="servicios.html"><i class="fa-regular fa-calendar-days"></i> Servicios</a>
+                <a href="recetas.html" class="active"><i class="fa-solid fa-file-prescription"></i> Mis Recetas</a>
+                <a href="chat.html" class="active"><i class="fa-regular fa-comments"></i> Ayuda</a>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="chat-wrapper">
+            
+            <div class="chat-card">
+                
+                <div class="chat-header">
+                    <div class="agent-avatar">
+                        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" alt="Bot">
+                        <div class="status-dot"></div>
+                    </div>
+                    <div class="agent-info">
+                        <h3>Asistente SanaSana</h3>
+                        <p>Respuesta inmediata</p>
+                    </div>
+                </div>
+
+                <div class="chat-body" id="chatBody">
+                    
+                    <div class="message bot">
+                        <div class="msg-bubble">
+                            <p>¡Hola! 👋 Soy el asistente virtual de SanaSana.</p>
+                        </div>
+                    </div>
+                    <div class="message bot">
+                        <div class="msg-bubble">
+                            <p>¿En qué puedo ayudarte el día de hoy?</p>
+                        </div>
+                    </div>
+                    
+                    <div class="quick-replies" id="quickReplies">
+                        <button onclick="sendQuickMsg('Quiero reservar una cita')">📅 Reservar Cita</button>
+                        <button onclick="sendQuickMsg('Ver mis recetas')">💊 Mis Recetas</button>
+                        <button onclick="sendQuickMsg('Horarios de atención')">⏰ Horarios</button>
+                        <button onclick="sendQuickMsg('Hablar con un humano')">support_agent Asesor</button>
+                    </div>
+
+                </div>
+
+                <div class="chat-footer">
+                    <input type="text" id="userInput" placeholder="Escribe tu consulta aquí..." onkeypress="handleEnter(event)">
+                    <button class="btn-send" onclick="sendMessage()">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/chat.js"></script>
+</body>
+</html>
